@@ -38,6 +38,7 @@ leetcode
 | [1992-find-all-groups-of-farmland](https://github.com/mounikapawar24/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/mounikapawar24/Leetcode/tree/main/2029-stone-game-ix/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/mounikapawar24/Leetcode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/mounikapawar24/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/mounikapawar24/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/mounikapawar24/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/mounikapawar24/Leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -347,6 +348,7 @@ leetcode
 | [0032-longest-valid-parentheses](https://github.com/mounikapawar24/Leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0856-score-of-parentheses](https://github.com/mounikapawar24/Leetcode/tree/main/0856-score-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/mounikapawar24/Leetcode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/mounikapawar24/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/mounikapawar24/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2751-robot-collisions](https://github.com/mounikapawar24/Leetcode/tree/main/2751-robot-collisions/) | Hard |
 ## Binary Search
@@ -586,4 +588,8 @@ leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mounikapawar24/Leetcode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/mounikapawar24/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
